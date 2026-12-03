@@ -82,7 +82,7 @@ class Grid:
         self.height = len(self.rows)
 
     def __str__(self):
-        return "\n".join("".join(line) for line in self.rows)
+        return "".join("".join(line) for line in self.rows)
 
     def replace(self, position, char):
         self.rows[position.row][position.col] = str(char)

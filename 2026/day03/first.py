@@ -2,7 +2,7 @@ from utils import Grid
 colors = "roygbv"
 
 if __name__ == '__main__':
-    file = open('3.txt', 'r')
+    file = open('input.txt', 'r')
     lines = file.readlines()
     grid = Grid(lines)
 
