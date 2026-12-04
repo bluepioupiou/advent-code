@@ -1,6 +1,6 @@
 from pathlib import Path
 import pytest
-from second import solve, square_corners
+from part2 import solve, square_corners
 
 CASES = sorted((Path(__file__).parent / "cases").glob("*.in"))
 

@@ -1,8 +1,9 @@
+from pathlib import Path
 from utils import Grid 
 colors = "roygbv"
 
 if __name__ == '__main__':
-    file = open('input.txt', 'r')
+    file = open(Path(__file__).parent.parent / 'input.txt', 'r')
     lines = file.readlines()
     grid = Grid(lines)
 

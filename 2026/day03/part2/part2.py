@@ -29,5 +29,5 @@ def solve(lines: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    lines = Path("input.txt").read_text().splitlines()
+    lines = (Path(__file__).parent.parent / "input.txt").read_text().splitlines()
     print(solve(lines))
